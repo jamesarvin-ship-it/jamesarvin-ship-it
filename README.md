@@ -59,6 +59,16 @@ Priced on annual construction volume, not seat count. AI woven through every too
 
 ---
 
+## ⚙️ Under the hood
+
+<img src="assets/size.svg" alt="343 server functions, 432 page files, 2,076 interface files, 1,863 test files, 4,696 database changes, 5 product lines" width="100%" />
+
+<img src="assets/system.svg" alt="Web, iOS and Android apps on Supabase, with PostgreSQL, AI models and integrations" width="100%" />
+
+<sub>Counted from the main Mavricon codebase, 2 December 2026.</sub>
+
+---
+
 ## 🛠️ Stack
 
 <p>
