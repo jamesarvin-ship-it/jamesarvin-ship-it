@@ -39,6 +39,8 @@ Founder & CEO, Mavricon · Enterprise platforms · Autonomous engineering
 
 <img src="assets/numbers.svg" alt="31,083 commits, 139,856 file edits, 420 pull requests merged, 9.5 times monthly commits November vs July, 84 percent of days active, 35,380 files touched" width="100%" />
 
+<img src="assets/work.svg" alt="2,872 feature commits and 3,581 fix commits on main" width="100%" />
+
 <img src="assets/commits.svg" alt="Commits per month, 2026" width="100%" />
 
 <img src="assets/edits.svg" alt="File edits per month, 2026" width="100%" />
