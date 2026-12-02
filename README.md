@@ -6,7 +6,9 @@
 
 # James Arvin
 
-### Founder & CEO, Mavricon
+### Building software at scale.
+
+Founder & CEO, Mavricon · Enterprise platforms · Autonomous engineering
 
 `The OS for Construction. Built by builders.`
 
@@ -21,15 +23,25 @@
 
 ---
 
+## 🚀 Products
+
+<img src="assets/products.svg" alt="Mavricon, construction management. Mavriconnect, AI engineering orchestration." width="100%" />
+
+---
+
+## 🤖 Autonomous engineering
+
+<img src="assets/agents.svg" alt="Human oversight, orchestration engine, project manager, builder agents and quality checks, verified delivery" width="100%" />
+
+---
+
 ## 📊 The build log
 
-<img src="assets/numbers.svg" alt="31,083 commits, 139,856 file edits, 35,380 files touched, 281 active days of 336, 420 pull requests merged, 909 commits in one day" width="100%" />
+<img src="assets/numbers.svg" alt="31,083 commits, 139,856 file edits, 420 pull requests merged, 9.5 times monthly commits November vs July, 84 percent of days active, 35,380 files touched" width="100%" />
 
 <img src="assets/commits.svg" alt="Commits per month, 2026" width="100%" />
 
 <img src="assets/edits.svg" alt="File edits per month, 2026" width="100%" />
-
-<img src="assets/hours.svg" alt="Commits by hour of day" width="100%" />
 
 <sub>Snapshot of 1 January to 2 December 2026 (*December is two days). Mavricon repositories, all branches, including AI-agent commits and some not yet pushed or merged, so it is higher than the GitHub contribution graph.</sub>
 
@@ -69,21 +81,6 @@ Priced on annual construction volume, not seat count. AI woven through every too
 
 ---
 
-## 🛠️ Stack
-
-<p>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-<img src="https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white" />
-<img src="https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
-<img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" />
-<img src="https://img.shields.io/badge/Claude-D97706?style=flat-square&logo=anthropic&logoColor=white" />
-<img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" />
-</p>
-
----
-
 ## 💼 Now hiring
 
 **Founding engineers** who ship fast, own problems end-to-end, push back when the direction's wrong, and are AI-native by default.
@@ -98,8 +95,6 @@ Priced on annual construction volume, not seat count. AI woven through every too
 ---
 
 <div align="center">
-
-![Profile views](https://komarev.com/ghpvc/?username=jamesarvin-ship-it&style=flat-square&color=FF7700&label=Profile+Views)
 
 *Built in Brisbane · Shipped Daily*
 
