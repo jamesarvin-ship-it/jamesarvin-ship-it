@@ -1,7 +1,7 @@
 <div align="center">
 
-<!-- LOGO: replace the URL below with your uploaded logo -->
-</div><img width="1920" height="621" alt="mavricon-logo-long-light" src="https://github.com/user-attachments/assets/27407a01-6613-4612-ac68-2eeccb1d1fac" />
+<img src="assets/banner.svg" alt="Mavricon" width="100%" />
+
 <br/><br/>
 
 # James Arvin
@@ -18,6 +18,20 @@
 [![Email](https://img.shields.io/badge/Email-D97706?style=for-the-badge&logo=gmail&logoColor=white)](mailto:james@mavricon.com)
 
 </div>
+
+---
+
+## 📊 The build log
+
+<img src="assets/numbers.svg" alt="31,083 commits, 139,856 file edits, 35,380 files touched, 281 active days of 336, 420 pull requests merged, 909 commits in one day" width="100%" />
+
+<img src="assets/commits.svg" alt="Commits per month, 2026" width="100%" />
+
+<img src="assets/edits.svg" alt="File edits per month, 2026" width="100%" />
+
+<img src="assets/hours.svg" alt="Commits by hour of day" width="100%" />
+
+<sub>Snapshot of 1 January to 2 December 2026 (*December is two days). Mavricon repositories, all branches, including AI-agent commits and some not yet pushed or merged, so it is higher than the GitHub contribution graph.</sub>
 
 ---
 
@@ -57,23 +71,6 @@ Priced on annual construction volume, not seat count. AI woven through every too
 <img src="https://img.shields.io/badge/Claude-D97706?style=flat-square&logo=anthropic&logoColor=white" />
 <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" />
 </p>
-
----
-
-## 📊 The build log
-
-*Most of Mavricon lives in private repos — the contribution graph tells the real story.*
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=jamesarvin-ship-it&show_icons=true&count_private=true&hide_border=true&bg_color=0F1E3B&title_color=FF7700&icon_color=FF7700&text_color=E4E9F2&ring_color=FF7700" height="180" />
-<img src="https://github-readme-streak-stats.herokuapp.com?user=jamesarvin-ship-it&hide_border=true&background=0F1E3B&ring=FF7700&fire=FF7700&currStreakLabel=FF7700&sideLabels=E4E9F2&currStreakNum=E4E9F2&sideNums=E4E9F2&dates=8A9AB8&stroke=FF7700" height="180" />
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=jamesarvin-ship-it&bg_color=0F1E3B&color=FF7700&line=FF7700&point=FFFFFF&area=true&area_color=FF7700&hide_border=true&custom_title=Contribution%20Activity" width="98%" />
-
-</div>
 
 ---
 
