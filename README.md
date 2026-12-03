@@ -66,7 +66,7 @@ Founder & CEO, Mavricon · Enterprise platforms · Autonomous engineering
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/contributions-dark.svg"><img src="assets/contributions-light.svg" alt="Contributions and commits per month: GitHub contributions synced daily, plus commits GitHub cannot attribute" width="100%"></picture>
 
-<sub>This chart updates daily from GitHub, plus a fixed count of commits signed with a broken local git identity. The other build-log figures are the snapshot below.</sub>
+<sub>This chart updates daily from GitHub, plus a fixed count of commits signed with a broken local git identity. The other build-log figures are a fixed 2 December snapshot.</sub>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/edits-dark.svg"><img src="assets/edits-light.svg" alt="File edits per month, 2026" width="100%"></picture>
 
